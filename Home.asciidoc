@@ -17,7 +17,8 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
 
 ==== To remove a single duplicate workload
   pcemigrate.sh -d -w <workload-name> -f <pce>
-  __example: pcemigrate.sh -d -w test-wkld1 -f snc1-1936__
+ pcemigrate.sh -d -w <workload-name> -f <pce>
+
 
 
 
