@@ -13,6 +13,13 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
   -f|--from-pce pce_name  Source PCE
   -t|--to-pce pce_name    Target PCE
 
+=== Steps to migrate On-Prem PCE to SaaS PCE
+==== Pre-requisites
+* Clean up Illumio objects (labels, label groups, services, rules, rulesets, workloads) in SaaS PCE
+* If there are AUS, Virtual Services bound rule, pre-create the User groups, and Virtual Services objects
+
+
+
 === Command Examples
 
 ==== To remove a single duplicate workload
