@@ -1,6 +1,6 @@
-= Overview
+== Overview
 
-= Syntax
+== Syntax
 Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
 
   -e|--export             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
@@ -12,8 +12,8 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
   -f|--from-pce pce_name  Source PCE
   -t|--to-pce pce_name    Target PCE
 
-= Command Examples
-== To remove a single duplicate workload
+== Command Examples
+=== To remove a single duplicate workload
   -e|--export             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
   -i|--import             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
   -c|--create-umwl        Create unmanaged workloads on existing managed workloads
