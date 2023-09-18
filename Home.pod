@@ -12,7 +12,7 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
   -f|--from-pce pce_name  Source PCE
   -t|--to-pce pce_name    Target PCE
 
-==head2 Command Examples
-==head3 To remove a single duplicate workload
+=head2 Command Examples
+=head3 To remove a single duplicate workload
 
 ./pcemigrate.sh -d -w test-wkld1 -f snc1-1936
