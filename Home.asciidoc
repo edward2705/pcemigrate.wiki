@@ -15,8 +15,8 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
 
 == Command Examples
 
-=== To remove a single duplicate workload
-./pcemigrate.sh -d -w test-wkld1 -f snc1-1936
+== To remove a single duplicate workload
+
 ./pcemigrate.sh -d -w test-wkld1 -f snc1-1936
 . setting active pce to snc1-1936
 2023-02-27 17:50:13  [INFO] - snc1-1936 is default PCE
