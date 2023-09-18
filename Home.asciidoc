@@ -1,6 +1,6 @@
-=head1 Overview
+ Overview
 
-=head3 Syntax
+== Syntax
 
 Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
 
@@ -13,8 +13,8 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
   -f|--from-pce pce_name  Source PCE
   -t|--to-pce pce_name    Target PCE
 
-=head2 Command Examples
-=head3 To remove a single duplicate workload
+== Command Examples
+=== To remove a single duplicate workload
 
 ./pcemigrate.sh -d -w test-wkld1 -f snc1-1936
 
