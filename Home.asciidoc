@@ -3,7 +3,7 @@ The pcemigrate.sh script is a wrapper script that utilize workloader to export a
 
 == Syntax
 
-Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
+**Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
 
   -e|--export             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
   -i|--import             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
