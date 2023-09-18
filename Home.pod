@@ -2,7 +2,7 @@
 
 =head2 Syntax
 
-Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
+=head3 Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
 
   -e|--export             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
   -i|--import             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
