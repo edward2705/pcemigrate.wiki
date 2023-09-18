@@ -17,7 +17,112 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
 
 ==== To remove a single duplicate workload
   pcemigrate.sh -d -w <workload-name> -f <pce>
-    pcemigrate.sh -d -w <workload-name> -f <pce>
+
+----
+./pcemigrate.sh -d -w test-wkld1 -f snc1-1936
+
+----
+----
+. setting active pce to snc1-1936
+
+----
+----
+2023-02-27 17:50:13  [INFO] - snc1-1936 is default PCE
+
+----
+----
+. executing on snc1-1936: ./workloader wkld-export --managed-only --output-file ./exported_data/snc1-1936.wkld-export-managed.csv
+
+----
+----
+2023-02-27 17:50:13  [INFO] - output file: ./exported_data/snc1-1936.wkld-export-managed.csv
+
+----
+----
+2023-02-27 17:50:13  [INFO] - 2 workloads exported
+
+----
+----
+2023-02-27 17:50:13  [INFO] - wkld-export completed
+
+----
+----
+2023-02-27 17:50:13  [INFO] - output file: ./exported_data/backup/snc1-1936.wkld-export.20230227.175013.csv
+
+----
+----
+2023-02-27 17:50:13  [INFO] - 2 workloads exported
+
+----
+----
+2023-02-27 17:50:13  [INFO] - wkld-export completed
+
+----
+----
+. executing on snc1-1936: ./workloader umwl-cleanup --output-file ./exported_data/snc1-1936.umwl-cleanup.csv
+
+----
+----
+2023-02-27 17:50:13  [INFO] - 2 matches found
+
+----
+----
+2023-02-27 17:50:13  [INFO] - output file: ./exported_data/snc1-1936.umwl-cleanup.csv
+
+----
+----
+managed_hostname,umwl_hostname,umwl_name,managed_interfaces,umwl_interfaces,managed_role,umwl_role,managed_app,umwl_app,managed_env,umwl_env,managed_loc,umwl_loc,umwl_href,managed_href,href,role,app,env,loc
+
+----
+----
+test-wkld1,test-wkld1-umw,test-wkld1-umw,ens160:192.168.101.220,ens160:192.168.101.220,r.web,r.web,a.app1,a.app1,e.prod,e.prod,l.nj,l.nj,/orgs/1/workloads/6f7e165c-b1e5-45af-9365-baa80fa1987d,/orgs/1/workloads/d0cb3649-f31f-4a9a-8186-4a01420f75ed,/orgs/1/workloads/d0cb3649-f31f-4a9a-8186-4a01420f75ed,r.web,a.app1,e.prod,l.nj
+
+----
+----
+. executing on snc1-1936: ./workloader delete --header umwl_href --update-pce --no-prompt ./exported_data/snc1-1936.umwl-cleanup.csv
+
+----
+----
+2023-02-27 17:50:13  [INFO] - CSV Line - 1 - first row is header - skipping
+
+----
+----
+2023-02-27 17:50:13  [INFO] - 1 records identified to be deleted...
+
+----
+----
+2023-02-27 17:50:13  [INFO] - unmanaged workloads:1
+
+----
+----
+2023-02-27 17:50:13  [INFO] - deleting non-workload objects...
+
+----
+----
+2023-02-27 17:50:13  [INFO] - 0 items deleted
+
+----
+----
+2023-02-27 17:50:13  [INFO] - 0 items skipped.
+
+----
+----
+2023-02-27 17:50:13  [INFO] - using bulk api action delete workloads ...
+
+----
+----
+2023-02-27 17:50:13  [INFO] - Bulk API actions happen in 1,000 workload chunks. 1 delete calls will be required to process the 1 workloads.
+
+----
+----
+2023-02-27 17:50:14  [INFO] - API Call 1 of 1 - complete - status code 200.
+
+----
+----
+2023-02-27 17:50:14  [INFO] - delete completed
+----
+
+
 
 
 
