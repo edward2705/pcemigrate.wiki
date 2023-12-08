@@ -35,7 +35,6 @@ The script was written in Powershell for Windows deployment and bash for Linux d
 
 ++++
 There are two migration types:
-.Bulleted
 * pair - unpair and pair the VEN
 * activate - deactivate and activate the VEN
 ++++
