@@ -1,7 +1,8 @@
-== PCE Migration script
+== PCE and VEN Migration Tool
+=== pcemigrate script
 The pcemigrate.sh script is a wrapper script that utilizes workloader tool to export and import Illumio objects.
 
-== Syntax
+=== Syntax
 
 Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
 
