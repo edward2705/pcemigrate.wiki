@@ -33,11 +33,76 @@ The script was written in Powershell for Windows deployment and bash for Linux d
     -profile_id PROFILE_ID [required for migrate_type=pair ]
     -vendir VEN Directory, default: c:\Program Files\Illumio [optional]
 
-forced +
-There are two migration types:
-* pair - unpair and pair the VEN
-* activate - deactivate and activate the VEN
-
+[qanda]
+.There are two migration types:
+- pair - unpair and pair the VEN
+- activate - deactivate and activate the VEN
 
 The script can either use the configuration file which defines the parameter needed or pass the parameter via CLI.
+
+==== Using configuration file
+The script requires ven-migrate.conf with the following parameters 
+
+  pce=pce_fqdn
+  port=pce_port
+  activation_code=ven_activation_code
+  api_version=api_version
+  profile_id=ven_profile_id 
+  migrate_type=pair_or_activate
+
+===== ven-migrate.conf example:
+  pce=us-scp14.illum.io
+  port=443
+  activation_code=1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c
+  api_version=v25
+  profile_id=223423657
+  migrate_type=pair
+
+==== Syntax: ./ven-migrate.sh --use configfile
+----
+# ./ven-migrate.sh  --use_configfile
+2023-12-08 13:53:01 ./ven-migrate.conf file found!
+2023-12-08 13:53:01 pce: snc1.internal.local, port: 8443, activation_code: 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c
+2023-12-08 13:53:01 migrate_type: pair, api_version: v25, profile_id: 2
+2023-12-08 13:53:01 executing ven unpair command
+2023-12-08 13:53:01 /opt/illumio_ven/illumio-ven-ctl unpair open
+Stopping venAgentMonitor:    ...done.
+...
+2023-12-08T13:53:25-05:00 Removed binary distribution tree from /opt
+2023-12-08T13:53:26-0500 Uninstall successful
+
+VEN has been SUCCESSFULLY unpaired with Illumio
+
+2023-12-08 13:53:26 executing ven pairing command
+2023-12-08 13:53:26 rm -fr /opt/illumio_ven_data/tmp && umask 026 && mkdir -p /opt/illumio_ven_data/tmp && curl --tlsv1 "https://snc1.internal.local:8443/api/v25/software/ven/image?pair_script=pair.sh&profile_id=2" -o /opt/illumio_ven_data/tmp/pair.sh && chmod +x /opt/illumio_ven_data/tmp/pair.sh && /opt/illumio_ven_data/tmp/pair.sh --management-server snc1.internal.local:8443 --activation-code 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c --enforcement_mode "visibility_only" --role "r.web" --app "a.app1" --env "e.prod" --loc "l.ny"
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 37268    0 37268    0     0   189k      0 --:--:-- --:--:-- --:--:--  189k
+
+             Installing Illumio
+             ------------------
+Retrieving Illumio Packages [x86_64][CentOS][7.9] ..........
+Validating sha256 .................
+Installing Illumio Packages ..........
+EXPECTED_VERSION: 22.5.30-9870.c7
+INSTALLED_VERSION: 22.5.30-9870.c7
+....
+Pairing with Illumio .................
+
+               Pairing Status
+               --------------
+Pairing Configuration exists ......SUCCESS
+VEN Manager Daemon running ........SUCCESS
+Master Configuration retrieval ....SUCCESS
+VEN Configuration retrieval .......SUCCESS
+
+VEN has been SUCCESSFULLY paired with Illumio
+----
+
+
+
+  
+
+
+
 
