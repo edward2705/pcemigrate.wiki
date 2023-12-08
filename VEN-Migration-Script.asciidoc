@@ -58,7 +58,8 @@ The script requires ven-migrate.conf with the following parameters
   profile_id=223423657
   migrate_type=pair
 
-===== Syntax: ./ven-migrate.sh --use configfile
+===== Command Examples
+Syntax: ./ven-migrate.sh --use configfile
 ----
 # ./ven-migrate.sh  --use_configfile
 2023-12-08 13:53:01 ./ven-migrate.conf file found!
