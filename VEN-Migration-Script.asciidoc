@@ -1,19 +1,24 @@
 == Overview
-The pcemigrate.sh script is a wrapper script that utilizes workloader tool to export and import Illumio objects.
+The VEN migration tool was written to simplify the VEN migration process. 
+The script was written in Powershell for Windows deployment and bash for Linux deployment.
 
 === Syntax
+==== Linux Platform
 
-Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
+Usage: ./ven-migrate.sh --use_configfile --pce pce [ --port port ] --activation_code activation_code --migrate_type [ activate | pair] [ --api_version API_VERSION ] [ --profile_id profile_id ] [ --vendir VEN directory ]
+Where:
+  --use_configfile
+    Use ven-migrate.conf configuration file
+  --pce pce
+  --port port, default: 443 [optional]
+  --activation_code activation code
+  --migrate_type activate | pair
+    activate = deactivate and activate the ven
+    pair = unpair and pair the ven
+  --api_version API_VERSION, default: v25
+  --profile_id profile_id
+  --vendir VEN directory, default: /opt/illumio_ven
 
-  -e|--export             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
-  -i|--import             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
-  -c|--create-umwl        Create unmanaged workloads on existing managed workloads
-  -d|--delete-umwl        Delete unmanaged workloads on existing managed workloads
-  -s|--commit             Commit umwl changes [functionality to be added]
-  -w|--workload           Workload
-  -g|--gen-workloads      generate workloads.csv file
-  -f|--from-pce pce_name  Source PCE
-  -t|--to-pce pce_name    Target PCE
 
 
 === Command Examples
