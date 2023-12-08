@@ -25,8 +25,6 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
 ==== To import Illumio Objects 
   ./pcemigrate.sh -i -f <source_pce> -t <target_pce>
 
-
-
 ==== To remove a single duplicate workload
   ./pcemigrate.sh -d -w <workload-name> -f <pce>
 
