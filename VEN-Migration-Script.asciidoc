@@ -33,8 +33,7 @@ The script was written in Powershell for Windows deployment and bash for Linux d
     -profile_id PROFILE_ID [required for migrate_type=pair ]
     -vendir VEN Directory, default: c:\Program Files\Illumio [optional]
 
-.Optional Title
-[NOTE]
+forced +
 There are two migration types:
 * pair - unpair and pair the VEN
 * activate - deactivate and activate the VEN
