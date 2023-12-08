@@ -1,6 +1,6 @@
 == Overview
 The VEN migration tool was written to simplify the VEN migration process. 
-The script was written in Powershell for Windows deployment and bash for Linux deployment.
+The script was written in Powershell for Windows and bash for Linux deployment.
 
 === Syntax
 ==== Linux Platform
