@@ -38,3 +38,7 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
 
 ==== To remove all duplicate workloads. The script will remove unmanaged workloads referencing to managed workloads.
   ./pcemigrate.sh -d -f <pce>
+
+==== To generate workloads.csv file needed for ven-migration metadata
+  ./pcemigrate.sh -f <pce> --gen-workloads
+
