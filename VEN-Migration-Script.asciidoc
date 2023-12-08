@@ -33,21 +33,9 @@ The script was written in Powershell for Windows deployment and bash for Linux d
     -profile_id PROFILE_ID [required for migrate_type=pair ]
     -vendir VEN Directory, default: c:\Program Files\Illumio [optional]
 
+There are two migration types:
+* pair - unpair and pair the VEN
+* activate - deactivate and activate the VEN
 
+The script can either use the configuration file which defines the parameter needed or pass the parameter via CLI.
 
-=== Command Examples
-
-==== To Configure workloader to connect to On-Prem PCE and SaaS PCE
-  ./workloader pce-add
-
-==== To export Illumio Objects 
-  ./pcemigrate.sh -e -f <source_pce>
-
-==== To import Illumio Objects 
-  ./pcemigrate.sh -i -f <source_pce> -t <target_pce>
-
-==== To remove a single duplicate workload
-  ./pcemigrate.sh -d -w <workload-name> -f <pce>
-
-==== To remove a all duplicate workloads
-  ./pcemigrate.sh -d -f <pce>
