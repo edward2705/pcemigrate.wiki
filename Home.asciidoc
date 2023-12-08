@@ -1,5 +1,5 @@
 == Overview
-The pcemigrate.sh script is a wrapper script that utilize workloader to export and import Illumio objec
+The pcemigrate.sh script is a wrapper script that utilizes workloader tool to export and import Illumio objects.
 
 == Syntax
 
