@@ -34,8 +34,8 @@ The script was written in Powershell for Windows deployment and bash for Linux d
     -vendir VEN Directory, default: c:\Program Files\Illumio [optional]
 
 There are two migration types:
-  * pair - unpair and pair the VEN
-  * activate - deactivate and activate the VEN
+ pair - unpair and pair the VEN
+ activate - deactivate and activate the VEN
 
 
 The script can either use the configuration file which defines the parameter needed or pass the parameter via CLI.
