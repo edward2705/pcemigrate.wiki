@@ -1,6 +1,6 @@
 == Overview
- The VEN migration tool was written to simplify the VEN migration process. 
- The script was written in Powershell for Windows deployment and bash for Linux deployment.
+The VEN migration tool was written to simplify the VEN migration process. 
+The script was written in Powershell for Windows deployment and bash for Linux deployment.
 
 === Syntax
 ==== Linux Platform
@@ -33,11 +33,12 @@
     -profile_id PROFILE_ID [required for migrate_type=pair ]
     -vendir VEN Directory, default: c:\Program Files\Illumio [optional]
 
+++++
 There are two migration types:
 .Bulleted
 * pair - unpair and pair the VEN
 * activate - deactivate and activate the VEN
-
+++++
 
 The script can either use the configuration file which defines the parameter needed or pass the parameter via CLI.
 
