@@ -11,8 +11,10 @@ Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl
   -d|--delete-umwl        Delete unmanaged workloads on existing managed workloads
   -s|--commit             Commit umwl changes [functionality to be added]
   -w|--workload           Workload
+  -g|--gen-workloads      generate workloads.csv file
   -f|--from-pce pce_name  Source PCE
   -t|--to-pce pce_name    Target PCE
+
 
 === Command Examples
 
