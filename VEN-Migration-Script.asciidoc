@@ -100,6 +100,24 @@ VEN Configuration retrieval .......SUCCESS
 VEN has been SUCCESSFULLY paired with Illumio
 ----
 
+=== Using CLI parameters
+Using migration option: migrate_type = pair
+
+----
+ ./ven-migrate.sh --pce snc1.internal.local --port 8443 --activation_code 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c --profile_id 2 --api_version v25 --migrate_type pair
+2023-12-08 14:04:56 pce: snc1.internal.local, port: 8443, activation_code: 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c
+2023-12-08 14:04:56 migrate_type: pair, api_version: v25, profile_id: 2
+2023-12-08 14:04:56 executing ven unpair command
+2023-12-08 14:04:56 /opt/illumio_ven/illumio-ven-ctl unpair open
+.....
+VEN has been SUCCESSFULLY unpaired with Illumio
+
+2023-12-08 14:05:21 executing ven pairing command
+2023-12-08 14:05:21 rm -fr /opt/illumio_ven_data/tmp && umask 026 && mkdir -p /opt/illumio_ven_data/tmp && curl --tlsv1 "https://snc1.internal.local:8443/api/v25/software/ven/image?pair_script=pair.sh&profile_id=2" -o /opt/illumio_ven_data/tmp/pair.sh && chmod +x /opt/illumio_ven_data/tmp/pair.sh && /opt/illumio_ven_data/tmp/pair.sh --management-server snc1.internal.local:8443 --activation-code 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c --enforcement_mode "visibility_only" --role "r.web" --app "a.app1" --env "e.prod" --loc "l.ny"
+.....
+.....
+VEN has been SUCCESSFULLY paired with Illumio
+----
 
 
   
