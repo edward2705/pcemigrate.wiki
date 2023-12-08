@@ -101,7 +101,7 @@ VEN has been SUCCESSFULLY paired with Illumio
 ----
 
 === Using CLI parameters
-Using migration option: migrate_type = pair
+==== Using migration option: migrate_type = pair
 
 ----
  ./ven-migrate.sh --pce snc1.internal.local --port 8443 --activation_code 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c --profile_id 2 --api_version v25 --migrate_type pair
@@ -119,6 +119,52 @@ VEN has been SUCCESSFULLY unpaired with Illumio
 VEN has been SUCCESSFULLY paired with Illumio
 ----
 
+==== Using migration option: migrate_type = activate
+
+----
+# ./ven-migrate.sh --pce snc1.internal.local --port 8443 --activation_code 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c --migrate_type activate
+2023-12-08 14:08:06 pce: snc1.internal.local, port: 8443, activation_code: 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c
+2023-12-08 14:08:06 migrate_type: activate, api_version: v25, profile_id:
+2023-12-08 14:08:06 deactivating the ven
+2023-12-08 14:08:06 executing /opt/illumio_ven/illumio-ven-ctl deactivate
+
+Deactivating the VEN...
+The VEN has been deactivated
+PCE was notified
+
+Agent state: unpaired
+
+2023-12-08 14:08:17 workload: test-wkld1; role: r.web; app: a.app1; env: e.prod; loc: l.ny
+2023-12-08 14:08:17 /opt/illumio_ven/illumio-ven-ctl activate --management-server snc1.internal.local:8443 --activation-code 1f01a58771d27fa70f5abc233453e8b3f5baffd1d5246fc0d1f2c4de83fe1b729638057fa5d11e94c --enforcement_mode visibility_only --role "r.web" --app "a.app1" --env "e.prod" --loc "l.ny"
+Checking Runtime Environment..........
+
+             Activating Illumio
+             ------------------
+Storing Activation Configuration .....
+Starting Illumio Processes............
+
+               Pairing Status
+               --------------
+Pairing Configuration exists ......SUCCESS
+VEN Manager Daemon running ........SUCCESS
+Master Configuration retrieval ....SUCCESS
+VEN Configuration retrieval .......SUCCESS
+
+VEN has been SUCCESSFULLY paired with Illumio
+
+2023-12-08 14:08:27 sleeping for 10 secs before checking the ven status
+2023-12-08 14:08:37
+Checking Runtime Environment..........
+Status for illumio-control:
+ - Environment Illumio VEN Environment is setup
+ - venAgentMgr venAgentMgr is running
+ - IPSec IPSec feature not enabled
+ - venPlatformHandler venPlatformHandler is running
+ - venVtapServer venVtapServer is running
+ - venAgentMonitor venAgentMonitor is running
+
+Agent state: illuminated
+----
 
   
 
