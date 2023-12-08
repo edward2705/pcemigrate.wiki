@@ -4,7 +4,6 @@ The script was written in Powershell for Windows deployment and bash for Linux d
 
 === Syntax
 ==== Linux Platform
-
   Usage: ./ven-migrate.sh --use_configfile --pce pce [ --port port ] --activation_code activation_code --migrate_type [ activate | pair] [ --api_version 
   API_VERSION ] [ --profile_id profile_id ] [ --vendir VEN directory ]
   Where:
@@ -19,6 +18,23 @@ The script was written in Powershell for Windows deployment and bash for Linux d
     --api_version API_VERSION, default: v25
     --profile_id profile_id
     --vendir VEN directory, default: /opt/illumio_ven
+
+==== Windows Platform
+  .\ven-migrate.ps1
+
+  Usage: ven-migrate.ps1 -pce PCE -activation_code ACTIVATION_CODE [ -vendir VEN_DIRECTORY ] [ -port PCE PORT ]
+  Where:
+    -use_configfile
+     use ven-migrate.conf configuration file
+    -pce PCE
+    -port PCE Port, default: 443 [optional]
+    -activation_code ACTIVATION_CODE
+    -migrate_type [pair | activate]
+    -api_version API_VERSION, default: v25 [optional, require for migrate_type=pair ]
+    -profile_id PROFILE_ID [optional, required for migrate_type=pair ]
+    -vendir VEN Directory, default: c:\Program Files\Illumio [optional]
+
+
 
 
 
