@@ -1,1 +1,34 @@
-TBD
+== Overview
+The pcemigrate.sh script is a wrapper script that utilizes workloader tool to export and import Illumio objects.
+
+=== Syntax
+
+Usage: ./pcemigrate.sh -e|--export -i|--import -c|--create-umwl -d|--delete-umwl --from-pce <pce_name> --to-pce <pce_name>
+
+  -e|--export             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
+  -i|--import             Export Illumio Objects (labels, labelgroups, service, rules, rulesets, workloads)
+  -c|--create-umwl        Create unmanaged workloads on existing managed workloads
+  -d|--delete-umwl        Delete unmanaged workloads on existing managed workloads
+  -s|--commit             Commit umwl changes [functionality to be added]
+  -w|--workload           Workload
+  -g|--gen-workloads      generate workloads.csv file
+  -f|--from-pce pce_name  Source PCE
+  -t|--to-pce pce_name    Target PCE
+
+
+=== Command Examples
+
+==== To Configure workloader to connect to On-Prem PCE and SaaS PCE
+  ./workloader pce-add
+
+==== To export Illumio Objects 
+  ./pcemigrate.sh -e -f <source_pce>
+
+==== To import Illumio Objects 
+  ./pcemigrate.sh -i -f <source_pce> -t <target_pce>
+
+==== To remove a single duplicate workload
+  ./pcemigrate.sh -d -w <workload-name> -f <pce>
+
+==== To remove a all duplicate workloads
+  ./pcemigrate.sh -d -f <pce>
