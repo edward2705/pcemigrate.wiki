@@ -2,6 +2,8 @@
 The VEN migration tool was written to simplify the VEN migration process. 
 The script was written in Powershell for Windows and bash for Linux deployment.
 
+It requires workloads.csv file generated from pcemigrate.sh script used for metadata label reference. 
+
 === Syntax
 ==== Linux Platform
   Usage: ./ven-migrate.sh --use_configfile --pce pce [ --port port ] --activation_code activation_code --migrate_type [ activate | pair] [ --api_version 
