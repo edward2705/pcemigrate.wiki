@@ -53,6 +53,7 @@ The script requires ven-migrate.conf with the following parameters
   api_version=api_version
   profile_id=ven_profile_id 
   migrate_type=pair_or_activate
+  proxy_server=ip_address:port <<<< only add this parameter if proxy server is needed
 
 ===== ven-migrate.conf example:
   pce=us-scp14.illum.io
