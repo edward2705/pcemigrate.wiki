@@ -6,7 +6,7 @@ It requires workloads.csv file generated from pcemigrate.sh script for metadata 
 
 === Syntax
 ==== Linux Platform
-  Usage: ./ven-migrate.sh --use_configfile --pce pce [ --port port ] --activation_code activation_code --proxy-server ip_address:port --migrate_type [ activate | pair] [ --api_version 
+  Usage: ./ven-migrate.sh --use_configfile --pce pce [ --port port ] --activation_code activation_code --proxy-server IP_ADDRESS:PORT --migrate_type [ activate | pair] [ --api_version 
   API_VERSION ] [ --profile_id profile_id ] [ --vendir VEN directory ]
   Where:
     --use_configfile
@@ -23,7 +23,7 @@ It requires workloads.csv file generated from pcemigrate.sh script for metadata 
     --vendir VEN directory, default: /opt/illumio_ven
 
 ==== Windows Platform
-  Usage: ven-migrate.ps1 -use_configfile -pce PCE [-port PORT] -activation_code ACTIVATION_CODE -proxy-server ip_address:port -migrate_type [activate|pair] [ -api_version
+  Usage: ven-migrate.ps1 -use_configfile -pce PCE [-port PORT] -activation_code ACTIVATION_CODE -proxy-server IP_ADDRESS:PORT -migrate_type [activate|pair] [ -api_version
     API_VERSION ] [ -profile_id PROFILE_ID ] [ -vendir VEN_DIRECTORY ]
   Where:
     -use_configfile
