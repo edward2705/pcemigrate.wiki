@@ -14,6 +14,7 @@ It requires workloads.csv file generated from pcemigrate.sh script for metadata 
     --pce pce
     --port port, default: 443 [optional]
     --activation_code activation code
+    --proxy-server ip_address:port
     --migrate_type activate | pair
       activate = deactivate and activate the ven
       pair = unpair and pair the ven
@@ -30,6 +31,7 @@ It requires workloads.csv file generated from pcemigrate.sh script for metadata 
     -pce PCE
     -port PCE Port, default: 443 [optional]
     -activation_code ACTIVATION_CODE
+    -proxy-server ip_address:port
     -migrate_type [pair | activate]
     -api_version API_VERSION, default: v25 [required for migrate_type=pair ]
     -profile_id PROFILE_ID [required for migrate_type=pair ]
